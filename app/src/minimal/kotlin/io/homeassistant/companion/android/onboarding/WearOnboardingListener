@@ -1,0 +1,6 @@
+package io.OvyonOS.companion.android.onboarding
+
+class WearOnboardingListener {
+    // No op
+
+}
